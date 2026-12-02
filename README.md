@@ -4,7 +4,7 @@ A multi-level error detection tool for a subset of C (*Mini C*), built with
 **Flex** and **Bison**, with a **Python/Tkinter** GUI.
 Course project for CSE 324 (Compiler Design Lab), Bangladesh University of Business and Technology (BUBT).
 
-![C](https://img.shields.io/badge/C11-analyzer-blue) ![Flex](https://img.shields.io/badge/Flex-lexer-orange) ![Bison](https://img.shields.io/badge/Bison-parser-yellow) ![Python](https://img.shields.io/badge/Python-Tkinter%20GUI-green) ![Tests](https://img.shields.io/badge/tests-19%20passing-brightgreen)
+![C](https://img.shields.io/badge/C11-analyzer-blue) ![Flex](https://img.shields.io/badge/Flex-lexer-orange) ![Bison](https://img.shields.io/badge/Bison-parser-yellow) ![Python](https://img.shields.io/badge/Python-Tkinter%20GUI-green) ![Tests](https://img.shields.io/badge/tests-19%20passing-brightgreen) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
 The analyzer reports every problem in one run, in four categories:
 
@@ -172,6 +172,10 @@ golden files with `python3 tests/run_tests.py --update`.
   user-defined function calls are reported as unsupported.
 - Logical checks are pattern-based. They can warn about correct code or miss some mistakes.
 - The tool analyzes code only. It does not generate machine code or run the program.
+
+## License
+
+Released under the [MIT License](LICENSE).
 
 ## Author
 
