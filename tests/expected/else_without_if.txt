@@ -1,0 +1,1 @@
+SYNTAX    |    3 | 'else' without a matching 'if'

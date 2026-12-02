@@ -1,0 +1,6 @@
+LEXICAL   |    5 | Invalid character '@'
+LEXICAL   |    6 | Invalid identifier '2count': a name cannot start with a digit
+LEXICAL   |    7 | Malformed number '12.3.4'
+LEXICAL   |    8 | Invalid character constant 'ab': it contains more than one character
+LEXICAL   |    9 | Invalid character '$'
+LEXICAL   |   10 | Unterminated string literal

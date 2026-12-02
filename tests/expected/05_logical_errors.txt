@@ -1,0 +1,10 @@
+LOGICAL   |    5 | Variable 'temp' is declared but never used
+LOGICAL   |    7 | Variable 'b' is assigned a value but never used
+LOGICAL   |   11 | Variable 'a' is used before it is initialized
+LOGICAL   |   12 | Division by zero
+LOGICAL   |   14 | Assignment 'x = 5' used as the condition of 'if'; did you mean '=='?
+LOGICAL   |   19 | Possible infinite loop: the condition is always true and the loop has no 'break' or 'return'
+LOGICAL   |   25 | Possible infinite loop: 'i' in the condition never changes inside the loop
+LOGICAL   |   29 | Comparison 'y == 3' has no effect; did you mean '='?
+LOGICAL   |   30 | printf format expects 2 values but 1 is given
+LOGICAL   |   32 | Unreachable code: this statement can never run (it follows 'return' at line 31)

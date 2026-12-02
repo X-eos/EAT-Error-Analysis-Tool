@@ -1,0 +1,5 @@
+LOGICAL   |   11 | Variable 'bonus' is used before it is initialized
+SYNTAX    |   17 | Missing ';' at the end of the statement
+SEMANTIC  |   19 | Type mismatch: cannot store a string in 'char' variable 'grade'
+LEXICAL   |   22 | The conditional operator '? :' is not supported in Mini C
+SEMANTIC  |   24 | Variable 'result' is not declared

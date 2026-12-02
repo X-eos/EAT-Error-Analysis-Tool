@@ -1,0 +1,7 @@
+SEMANTIC  |    6 | Variable 'a' is already declared at line 5
+SEMANTIC  |    7 | Variable 'sum' is not declared
+SEMANTIC  |    8 | Type mismatch: cannot store a string in 'int' variable 'b'
+SEMANTIC  |    9 | Keyword 'while' cannot be used as a variable name
+SEMANTIC  |   11 | Type mismatch: operator '%' requires integer operands, not 'float'
+SEMANTIC  |   12 | Type mismatch: cannot store a string in 'char' variable 'c'
+SEMANTIC  |   16 | 'break' used outside of a loop

@@ -1,0 +1,7 @@
+LEXICAL   |    3 | Unsupported preprocessor directive '#define'
+SYNTAX    |    6 | Type 'double' is not supported in Mini C
+LEXICAL   |    7 | Arrays ('[ ]') are not supported in Mini C
+SEMANTIC  |    7 | Variable 'SIZE' is not declared
+SYNTAX    |    8 | Expected a variable name but found '*'
+SYNTAX    |    9 | Function call 'strlen(...)' is not supported in Mini C
+SYNTAX    |   10 | 'switch' is not supported in Mini C

@@ -1,0 +1,4 @@
+LOGICAL   |    2 | Implicit conversion from 'float' to 'int' loses the fractional part of 'a'
+LOGICAL   |    4 | Self-assignment: 'a = a' has no effect
+LOGICAL   |    5 | Format '%d' expects an int, but argument 1 is 'float'
+LOGICAL   |    5 | Format '%s' expects a string, but argument 2 is 'int'

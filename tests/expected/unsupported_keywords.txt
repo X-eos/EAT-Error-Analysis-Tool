@@ -1,0 +1,2 @@
+SYNTAX    |    2 | Type 'double' is not supported in Mini C
+SYNTAX    |    4 | 'switch' is not supported in Mini C

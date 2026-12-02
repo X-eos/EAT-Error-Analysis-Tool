@@ -1,0 +1,1 @@
+LOGICAL   |    3 | Possible infinite loop: 'i' in the condition never changes inside the loop

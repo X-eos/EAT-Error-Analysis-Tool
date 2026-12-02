@@ -1,0 +1,5 @@
+SYNTAX    |    5 | Missing ';' at the end of the statement
+SYNTAX    |    7 | Missing ')' before '{'
+SYNTAX    |   10 | Missing condition in 'if' statement
+SYNTAX    |   13 | Incomplete expression: missing value after '+'
+SYNTAX    |   14 | Missing ')' before '{'

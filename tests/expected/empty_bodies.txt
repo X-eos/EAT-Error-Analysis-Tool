@@ -1,0 +1,2 @@
+LOGICAL   |    3 | Empty 'if' body: the ';' right after the condition ends the if-statement
+LOGICAL   |    5 | Empty loop body: the ';' right after 'while (...)' ends the loop

@@ -1,0 +1,6 @@
+LEXICAL   |    8 | Invalid character '#'
+SYNTAX    |    9 | Missing ';' at the end of the statement
+SEMANTIC  |   10 | Variable 'count' is not declared
+LOGICAL   |   12 | Assignment 'score = 100' used as the condition of 'if'; did you mean '=='?
+LOGICAL   |   16 | Division by zero
+LOGICAL   |   17 | Variable 'bonus' is used before it is initialized

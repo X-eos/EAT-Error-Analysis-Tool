@@ -1,0 +1,1 @@
+SYNTAX    |    3 | Missing '(' after 'if'
